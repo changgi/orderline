@@ -1,0 +1,16 @@
+{
+  "name": "orderline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Orderline — 인사·발령 대장의 기재·시보·정규임용·승진·전보·휴직·퇴직·보존을 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "NODE_OPTIONS=\"--require ./scripts/local-dns.cjs\" vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

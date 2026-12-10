@@ -1,0 +1,22 @@
+{
+  "name": "Orderline",
+  "short_name": "Orderline",
+  "description": "인사 발령대장 점검 — 기재·시보·정규임용·승진·전보·휴직·퇴직·보존을 여덟 신호로 짚는 정적 도구.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ea",
+  "theme_color": "#33413a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
